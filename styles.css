@@ -414,6 +414,32 @@ footer {
     font-style: normal
 }
 
+.bar {
+    background-color: #D4A373;
+}
+
+.option {
+    display: flex;
+    align-items: row;
+    padding-left: 5em;
+}
+
+#barA {
+    background-color: #7F5539;
+}
+
+#barC {
+    background-color: #7F5539;
+}
+
+#barE {
+    background-color: #7F5539;
+}
+
+#barG {
+    background-color: #7F5539;
+}
+
 
 
 
