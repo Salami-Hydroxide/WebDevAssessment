@@ -416,6 +416,11 @@ footer {
 
 .bar {
     background-color: #D4A373;
+    font-family: "National Park", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 35px;
+    font-weight: 500;
+    font-style: normal
 }
 
 .option {
