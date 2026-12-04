@@ -422,7 +422,7 @@ footer {
 
 .infogallery {
     display: flex;
-    justify-content: column;
+    flex-direction: column;
 }
 
 .LeftFootprints2 {
@@ -508,7 +508,7 @@ footer {
 
 .option {
     display: flex;
-    align-items: row;
+    flex-direction:row;
     padding-left: 5em;
 }
 
