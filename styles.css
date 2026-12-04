@@ -228,7 +228,9 @@ footer {
             justify-content: start;
         }
 
-
+        .battles {
+            padding-left: 5em;
+        }
     }
 
     .suggestions {
@@ -335,8 +337,9 @@ footer {
 
 @media (max-width: 768px) {
     .PastTitle {
-        flex-direction: column;
+        flex-direction: row;
         justify-content: start;
+        padding-right: 10em;
     }
 
     .battles-main-content {
@@ -356,11 +359,6 @@ footer {
         margin-bottom: 1em;
         display: none;
     }
-
-
-
-
-
 }
 
 /* About Page Stytles */
@@ -508,7 +506,7 @@ footer {
 
 .option {
     display: flex;
-    flex-direction:row;
+    flex-direction: row;
     padding-left: 5em;
 }
 
