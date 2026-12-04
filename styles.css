@@ -205,6 +205,31 @@ footer {
         margin: 2em 1em;
         flex-direction: column;
         align-items: flex-start;
+        size: 300px;
+        overflow-x: hidden;
+
+        .home-banner {
+            width: 440px;
+        }
+
+        .card1 {
+            flex-direction: column;
+        }
+
+        .card2 {
+            flex-direction: column;
+        }
+
+        .card3 {
+            flex-direction: column;
+        }
+
+        .logo {
+            max-width: 500px;
+            justify-content: start;
+        }
+
+
     }
 
     .suggestions {
@@ -310,6 +335,36 @@ footer {
     padding: 1em;
 }
 
+@media (max-width: 768px) {
+    .PastTitle {
+        flex-direction: column;
+        justify-content: start;
+    }
+
+    .battles-main-content {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .LeftFootprints {
+        margin-top: 1em;
+        margin-bottom: 1em;
+        display: none;
+
+    }
+
+    .RightFootprints {
+        margin-top: 1em;
+        margin-bottom: 1em;
+        display: none;
+    }
+
+
+
+
+
+}
+
 /* About Page Stytles */
 .sources {
     padding: 15px;
@@ -325,6 +380,16 @@ footer {
     font-family: "National Park", sans-serif;
     font-weight: 300;
     font-style: normal
+}
+
+@media (max-width: 768px) {
+    .sources2 {
+        flex-direction: column;
+        justify-content: start;
+        overflow-x: hidden;
+        max-width: 600px;
+        font-size: 9px;
+    }
 }
 
 /* Cryptid Information Page */
@@ -388,6 +453,27 @@ footer {
     color: #7F5539;
     background-color: #7F5539;
     padding: 1em;
+}
+
+@media (max-width: 768px) {
+    .info-main-content {
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 1.2em;
+    }
+
+    .LeftFootprints2 {
+        margin-top: 1em;
+        margin-bottom: 1em;
+        display: none;
+
+    }
+
+    .RightFootprints2 {
+        margin-top: 1em;
+        margin-bottom: 1em;
+        display: none;
+    }
 }
 
 /* Rankings Page Stytles */
@@ -491,6 +577,14 @@ footer {
     font-optical-sizing: auto;
     font-weight: 600;
     font-style: normal
+}
+
+@media (max-width: 768px) {
+    .viewergallery {
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 1.2em;
+    }
 }
 
 /* Contact Page Stytles */
