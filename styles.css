@@ -528,10 +528,15 @@ footer {
     background-color: #7F5539;
 }
 
-
-
-
-
+@media (max-width: 768px) {
+    .option {
+        flex-direction: row;
+        justify-content: start;
+        padding-left: 0;
+        overflow-x: hidden;
+        min-width: 50px;
+    }
+}
 
 /* Viewer Suggestions Page Stytles */
 .ViewerTitle {
